@@ -9,8 +9,8 @@ Python tasks completed during my Cyber Security internship at VirtualWorks (by N
 | # | Task | Status |
 |---|------|--------|
 | 1 | Password Strength Checker | Done |
-| 2 | Port Status Checker | Coming soon |
-| 3 | Email Risk Analyzer | Coming soon |
+| 2 | Port Status Checker | Done|
+| 3 | Email Risk Analyzer | Done |
 | 4 | File Protection Utility |Done|
 
 ## Task 1: Password Strength Checker
@@ -27,6 +27,23 @@ Checks how strong a password is and gives tips to improve it.
 
 **How to run:**
 python password_checker.py
-
 Enter a password when asked. Type `q` to quit.
 ## Task 2: Port Status Checker
+| 3 | Email Risk Analyzer | Done |
+## Task 3: Email Risk Analyzer
+
+Checks an email for common phishing signs and gives a risk level.
+
+**What it checks:**
+- Fake sender names and suspicious domains
+- Urgent or threatening language
+- Requests for passwords, OTPs or card details
+- Risky links (IP addresses, URL shorteners, http)
+- Risky attachments (.exe, .zip, .apk)
+
+**Result:** Low, Medium or High risk, with the reasons.
+
+**How to run:**
+python email_risk_analyzer.py
+
+Enter the sender, subject, body and attachment names when asked.
