@@ -11,7 +11,7 @@ Python tasks completed during my Cyber Security internship at VirtualWorks (by N
 | 1 | Password Strength Checker | Done |
 | 2 | Port Status Checker | Coming soon |
 | 3 | Email Risk Analyzer | Coming soon |
-| 4 | File Protection Utility | Coming soon |
+| 4 | File Protection Utility |Done|
 
 ## Task 1: Password Strength Checker
 
@@ -29,3 +29,4 @@ Checks how strong a password is and gives tips to improve it.
 python password_checker.py
 
 Enter a password when asked. Type `q` to quit.
+## Task 2: Port Status Checker
