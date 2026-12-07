@@ -61,3 +61,19 @@ Locks (encrypts) a file with a password and restores (decrypts) it later.
 python file_protection.py
 
 Choose 1 to protect or 2 to restore, then enter the file path and password.
+## Task 5: Login System with Attempt Limit
+| 5 | Login System with Attempt Limit | Done |
+A simple login system that protects accounts from repeated password guessing.
+
+**Features:**
+- Register with a username and password (minimum 8 characters)
+- Passwords are stored as salted hashes, never as plain text
+- Only 3 failed login attempts are allowed
+- After 3 failed attempts the account is locked for 30 seconds
+- Same error message for a wrong username or wrong password
+- Every login attempt is saved in `login_attempts.log`
+
+**How to run:**
+python login_system.py
+
+Choose 1 to register, 2 to log in, or 3 to quit.
