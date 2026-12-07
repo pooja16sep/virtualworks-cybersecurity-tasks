@@ -47,3 +47,17 @@ Checks an email for common phishing signs and gives a risk level.
 python email_risk_analyzer.py
 
 Enter the sender, subject, body and attachment names when asked.
+## Task 4: File Protection Utility
+
+Locks (encrypts) a file with a password and restores (decrypts) it later.
+
+**Features:**
+- Protect a file: saves an encrypted copy as `<name>.locked`
+- Restore a file: brings back the original with the same password
+- Wrong password shows an error instead of damaged data
+- Never overwrites existing files
+
+**How to run:**
+python file_protection.py
+
+Choose 1 to protect or 2 to restore, then enter the file path and password.
